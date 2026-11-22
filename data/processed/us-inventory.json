@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated": "2026-11-15T13:26:09.635Z",
+    "generated": "2026-11-22T14:01:56.364Z",
     "source": "https://files.zillowstatic.com/research/public_csvs/invt_fs/State_invt_fs_uc_sfrcondo_sm_month.csv",
-    "points": 103,
+    "points": 104,
     "first": "2018-03-31",
-    "last": "2026-09-30",
+    "last": "2026-10-31",
     "region": "US (state avg)"
   },
   "series": [
@@ -414,11 +414,15 @@
     },
     {
       "date": "2026-08-31",
-      "value": 27589.823529411766
+      "value": 27589.941176470587
     },
     {
       "date": "2026-09-30",
-      "value": 27580.882352941175
+      "value": 27599.470588235294
+    },
+    {
+      "date": "2026-10-31",
+      "value": 27548.058823529413
     }
   ]
 }
